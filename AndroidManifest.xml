@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.dsh.camccd">
+    <uses-sdk android:minSdkVersion="21" android:targetSdkVersion="29"/>
+    <application android:label="CamCCD Hook">
+        <meta-data android:name="xposedmodule" android:value="true"/>
+        <meta-data android:name="xposeddescription" android:value="When vivo camera CCD style is selected, force flash into TORCH (常亮补光)"/>
+        <meta-data android:name="xposedminversion" android:value="93"/>
+    </application>
+</manifest>
